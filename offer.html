@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bluestock Fintech - Offer Letter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .letter-card {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2.5rem;
+            background-color: #ffffff;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 
+                        0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        @media (max-width: 768px) {
+            .letter-card { margin: 1rem; padding: 1.5rem; }
+        }
+        .section-title { font-size: 1.125rem; font-weight: 600; color: #1D4ED8; margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="letter-card">
+        <!-- Header Section -->
+        <div class="flex flex-col sm:flex-row justify-between items-center mb-6">
+            <div class="text-center sm:text-left">
+                <div class="text-2xl font-bold text-blue-600">BLUESTOCK.in</div>
+                <div class="text-sm text-gray-600">+91 9225220170</div>
+                <div class="text-sm text-gray-600">hello@bluestock.in</div>
+                <div class="text-sm text-gray-600">www.bluestock.in</div>
+            </div>
+            <div class="mt-4 sm:mt-0 text-gray-500 font-semibold text-right">
+                <p>Date: {{date}}</p>
+                <p class="text-blue-600">#startupindia</p>
+            </div>
+        </div>
+
+        <hr class="border-t-2 border-dashed border-gray-300 mb-6">
+
+        <!-- Recipient -->
+        <div class="mb-6">
+            <p class="text-gray-700">Dear <span class="font-semibold">{{name}}</span>,</p>
+            <p class="text-sm text-gray-500 mt-1">Employee ID: BFSD85445</p>
+        </div>
+
+        <!-- Main Body -->
+        <div class="space-y-4 text-gray-700 leading-relaxed text-base">
+            <p>
+                We are delighted to offer you the position of <span class="font-semibold">{{role}} Intern</span> at Bluestock Fintech. 
+                After a careful review of your application and performance, we are confident in your abilities and look forward to your contributions.
+            </p>
+            <p>
+                This is a part-time, unpaid internship with remote working flexibility. You will collaborate closely with the Bluestock leadership team and gain hands-on experience in a dynamic fintech environment.
+            </p>
+        </div>
+
+        <!-- Internship Details -->
+        <div class="bg-blue-50 p-6 rounded-xl mt-8">
+            <h3 class="section-title">INTERNSHIP DETAILS:</h3>
+            <ul class="list-none space-y-2 text-gray-700">
+                <li class="flex items-center">
+                    <span class="text-blue-500 font-bold mr-2">&bull;</span> Position: <span class="ml-2 font-medium">{{role}} Intern</span>
+                </li>
+                <li class="flex items-center">
+                    <span class="text-blue-500 font-bold mr-2">&bull;</span> Working Hours: <span class="ml-2 font-medium">Flexible</span>
+                </li>
+                <li class="flex items-center">
+                    <span class="text-blue-500 font-bold mr-2">&bull;</span> Location: <span class="ml-2 font-medium">Remote</span>
+                </li>
+                <li class="flex items-center">
+                    <span class="text-blue-500 font-bold mr-2">&bull;</span> Duration: <span class="ml-2 font-medium">1 Jul 2025 - 30 Aug 2025</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Closing -->
+        <div class="mt-8 text-gray-700 leading-relaxed text-base">
+            <p>
+                Kindly acknowledge receipt of this offer letter and confirm your acceptance within 1 day. 
+                We are excited to welcome you to the Bluestock Fintech team and look forward to your valuable contributions.
+            </p>
+        </div>
+
+        <!-- Signature -->
+        <div class="mt-10 text-right">
+            <div class="text-blue-600 font-semibold text-lg">Bluestock Fintech</div>
+            <div class="text-gray-700 mt-1">HR Manager</div>
+            <div class="text-sm text-gray-500 mt-1">hr@bluestock.in</div>
+        </div>
+
+        <!-- Footer / Digital Sign -->
+        <div class="flex flex-col sm:flex-row justify-between items-center mt-6 text-gray-500 text-sm">
+            <p>This is a Digitally Signed Document</p>
+        </div>
+    </div>
+
+</body>
+</html>

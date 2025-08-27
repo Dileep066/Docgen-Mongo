@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DocGen - Mongo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 480px;
+      text-align: center;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, button, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background: #4CAF50;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    hr {
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📄 DocGen - Letter Generator</h1>
+
+    <!-- Single Form -->
+    <form id="docForm" method="POST">
+      <label>Name:</label>
+      <input type="text" name="name" required>
+
+      <label>Role:</label>
+      <input type="text" name="role" required>
+
+      <label>Date:</label>
+      <input type="date" name="date">
+
+      <button type="submit" formaction="/generate/offer">Generate Offer Letter</button>
+      <button type="submit" formaction="/generate/appointment">Generate Appointment Letter</button>
+      <button type="submit" formaction="/generate/experience">Generate Experience Letter</button>
+      <button type="submit" formaction="/generate/certificate">Generate Certificate</button>
+    </form>
+
+    <hr>
+
+    <!-- Bulk Upload -->
+    <h2>📂 Bulk Generation</h2>
+    <form id="bulkForm" method="POST" enctype="multipart/form-data" action="/generate/bulk">
+      <label>Upload CSV/Excel:</label>
+      <input type="file" name="file" accept=".csv,.xlsx,.xls" required>
+
+      <label>Select Document Type:</label>
+      <select name="doc_type">
+        <option value="offer">Offer Letters</option>
+        <option value="appointment">Appointment Letters</option>
+        <option value="experience">Experience Letters</option>
+        <option value="certificate">Certificates</option>
+      </select>
+
+      <button type="submit">Generate Bulk ZIP</button>
+    </form>
+  </div>
+</body>
+</html>
+
+

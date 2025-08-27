@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experience Letter</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f3f4f6;
+      margin: 0;
+      padding: 20px;
+    }
+    .letter-card {
+      max-width: 800px;
+      margin: auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+    .company-info {
+      color: #1e40af;
+      font-weight: bold;
+      font-size: 22px;
+    }
+    .company-contact {
+      font-size: 13px;
+      color: #555;
+      margin-top: 4px;
+    }
+    .date {
+      font-size: 14px;
+      color: #444;
+      text-align: right;
+    }
+    hr {
+      border: none;
+      border-top: 2px dashed #ccc;
+      margin: 20px 0;
+    }
+    .recipient {
+      margin-bottom: 20px;
+    }
+    .recipient p {
+      margin: 4px 0;
+      color: #444;
+    }
+    .recipient .name {
+      font-size: 18px;
+      font-weight: bold;
+      color: #111;
+    }
+    .content {
+      font-size: 15px;
+      color: #333;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+    .signature {
+      text-align: right;
+      margin-top: 40px;
+    }
+    .signature .company {
+      font-size: 16px;
+      font-weight: bold;
+      color: #1e40af;
+    }
+    .signature .role {
+      margin-top: 6px;
+      font-size: 14px;
+      color: #444;
+    }
+    .signature .email {
+      margin-top: 4px;
+      font-size: 12px;
+      color: #666;
+    }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 30px;
+      font-size: 12px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="letter-card">
+    <!-- Header -->
+    <div class="header">
+      <div>
+        <div class="company-info">BLUESTOCK.in</div>
+        <div class="company-contact">+91 9225220170</div>
+        <div class="company-contact">hello@bluestock.in</div>
+        <div class="company-contact">www.bluestock.in</div>
+      </div>
+      <div class="date">
+        <p>Date: {{date}}</p>
+        <p style="color:#1e40af; font-weight:bold;">#startupindia</p>
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- Recipient -->
+    <div class="recipient">
+      <p>To Whomsoever It May Concern,</p>
+      <p class="name">{{name}}</p>
+      <p style="font-size:13px; color:#777;">Employee ID: BFSD85445</p>
+    </div>
+
+    <!-- Body -->
+    <div class="content">
+      <p>
+        This is to certify that <strong>{{name}}</strong> has worked as a 
+        <strong>{{role}}</strong> at Bluestock Fintech
+      </p>
+      <p>
+        During this period, they demonstrated excellent skills, dedication, and professionalism.
+        Their contributions to the organization are highly appreciated.
+      </p>
+      <p>
+        We wish them all the best in their future endeavors.
+      </p>
+    </div>
+
+    <!-- Signature -->
+    <div class="signature">
+      <div class="company">Bluestock Fintech</div>
+      <div class="role">HR Manager</div>
+      <div class="email">hr@bluestock.in</div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>This is a Digitally Signed Document</p>
+      <p>To Verify, Scan QR Code</p>
+    </div>
+  </div>
+</body>
+</html>
